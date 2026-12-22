@@ -93,12 +93,12 @@ APRIORI DXE {
   INF Binaries/m55xq/QcomPkg/Drivers/UsbConfigDxe/UsbConfigDxe.inf
   INF Binaries/m55xq/QcomPkg/Drivers/UsbInitDxe/UsbInitDxe.inf
   INF Binaries/m55xq/QcomPkg/Drivers/ButtonsDxe/ButtonsDxe.inf
-#   INF Binaries/m55xq/QcomPkg/Drivers/TsensDxe/TsensDxe.inf
+  INF Binaries/m55xq/QcomPkg/Drivers/TsensDxe/TsensDxe.inf
 !if $(USE_CUSTOM_DISPLAY_DRIVER) == 1
   INF Binaries/m55xq/QcomPkg/Drivers/CPRDxe/CPRDxe.inf
 !endif
-#   INF Binaries/m55xq/QcomPkg/Drivers/GpiDxe/GpiDxe.inf
-#   INF Binaries/m55xq/QcomPkg/Drivers/UCDxe/UCDxe.inf
-#   INF Binaries/m55xq/QcomPkg/Drivers/RngDxe/RngDxe.inf
-#   INF Binaries/m55xq/QcomPkg/Drivers/SPI/SPI.inf
+  INF Binaries/m55xq/QcomPkg/Drivers/GpiDxe/GpiDxe.inf
+  INF Binaries/m55xq/QcomPkg/Drivers/UCDxe/UCDxe.inf
+  INF Binaries/m55xq/QcomPkg/Drivers/RngDxe/RngDxe.inf
+  INF Binaries/m55xq/QcomPkg/Drivers/SPI/SPI.inf
 }

@@ -65,8 +65,8 @@
 !if $(USE_CUSTOM_DISPLAY_DRIVER) == 1
   INF Binaries/m55xq/QcomPkg/Drivers/CPRDxe/CPRDxe.inf
 !endif
-#   INF Binaries/m55xq/QcomPkg/Drivers/GpiDxe/GpiDxe.inf
-#   INF Binaries/m55xq/QcomPkg/Drivers/SPI/SPI.inf
+  INF Binaries/m55xq/QcomPkg/Drivers/GpiDxe/GpiDxe.inf
+  INF Binaries/m55xq/QcomPkg/Drivers/SPI/SPI.inf
   INF Binaries/m55xq/QcomPkg/Drivers/SdccDxe/SdccDxe.inf
 #  INF Binaries/m55xq/QcomPkg/Drivers/FeatureEnablerDxe/FeatureEnablerDxe.inf
 
@@ -78,7 +78,7 @@
 
   INF Binaries/m55xq/QcomPkg/Drivers/ButtonsDxe/ButtonsDxe.inf
   INF Binaries/m55xq/QcomPkg/Drivers/UsbPwrCtrlDxe/UsbPwrCtrlDxe.inf
-#   INF Binaries/m55xq/QcomPkg/Drivers/TsensDxe/TsensDxe.inf
+  INF Binaries/m55xq/QcomPkg/Drivers/TsensDxe/TsensDxe.inf
   INF Binaries/m55xq/QcomPkg/Drivers/DDRInfoDxe/DDRInfoDxe.inf
   INF Binaries/m55xq/QcomPkg/Drivers/UsbfnDwc3Dxe/UsbfnDwc3Dxe.inf
   INF Binaries/m55xq/QcomPkg/Drivers/XhciPciEmulation/XhciPciEmulation.inf
@@ -92,8 +92,8 @@
   INF Binaries/m55xq/QcomPkg/Drivers/UsbDeviceDxe/UsbDeviceDxe.inf
   INF Binaries/m55xq/QcomPkg/Drivers/UsbConfigDxe/UsbConfigDxe.inf
   INF Binaries/m55xq/QcomPkg/Drivers/UsbInitDxe/UsbInitDxe.inf
-#   INF Binaries/m55xq/QcomPkg/Drivers/UCDxe/UCDxe.inf
-#   INF Binaries/m55xq/QcomPkg/Drivers/RngDxe/RngDxe.inf
+  INF Binaries/m55xq/QcomPkg/Drivers/UCDxe/UCDxe.inf
+  INF Binaries/m55xq/QcomPkg/Drivers/RngDxe/RngDxe.inf
 #  INF Binaries/m55xq/QcomPkg/Drivers/PILDxe/PILDxe.inf
 #  INF Binaries/m55xq/QcomPkg/Drivers/PILProxyDxe/PILProxyDxe.inf
   INF Binaries/m55xq/QcomPkg/Drivers/PmicGlinkDxe/PmicGlinkDxe.inf
