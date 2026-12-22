@@ -33,13 +33,31 @@ _CopyLoop:
   subs  x6, x6, #16
   b.ne  _CopyLoop
   ldr   x5, =FD_BASE
+  ldr   x6, =FD_SIZE
+_CleanLoop:
+  dc    civac, x5
+  add   x5, x5, #64
+  subs  x6, x6, #64
+  b.gt  _CleanLoop
+  ldr   x5, =FD_BASE
 
 _Entry:
+  /* Disable MMU (bit 0) and D-cache (bit 2) if ABL left them on */
+  mrs   x0, sctlr_el1
+  bic   x0, x0, #1
+  bic   x0, x0, #4
+  msr   sctlr_el1, x0
+  dsb   sy
+  ic    iallu
+  dsb   sy
+  isb
+
   br    x5
 
 _Dead:
   b     _Dead
 
+.ltorg
 .text
 .align 4
 
