@@ -187,11 +187,13 @@ def compile_boot_shim (boot_shim_config: dict, fd_config: dict) -> bool:
 
     # Get Kernel Header Flag
     requires_kernel_header = boot_shim_config.get ("requires_kernel_header", False)
+    text_offset_zero       = boot_shim_config.get ("text_offset_zero", False)
 
     # Set Compile Command
     cmd = [
         "make",
         f"REQUIRES_KERNEL_HEADER={int (requires_kernel_header)}",
+        f"TEXT_OFFSET_ZERO={int (text_offset_zero)}",
         f"FD_BASE={fd_base}",
         f"FD_SIZE={fd_size}"
     ]

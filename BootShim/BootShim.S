@@ -4,7 +4,11 @@ _Head:
 
 #if REQUIRES_KERNEL_HEADER == 1
 _StackBase:
+#if TEXT_OFFSET_ZERO == 1
+  .quad 0               /* Text Offset */
+#else
   .quad FD_BASE         /* Text Offset */
+#endif
 
 _StackSize:
   .quad FD_SIZE         /* Image Size */
