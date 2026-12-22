@@ -33,7 +33,7 @@
   INF Binaries/m55xq/QcomPkg/Drivers/HWIODxeDriver/HWIODxeDriver.inf
   INF Binaries/m55xq/QcomPkg/Drivers/I2C/I2C.inf
   INF Binaries/m55xq/QcomPkg/Drivers/DALTLMM/DALTLMM.inf
-#  INF Binaries/m55xq/QcomPkg/Drivers/PmicDxe/PmicDxe.inf
+  INF Binaries/m55xq/QcomPkg/Drivers/PmicDxe/PmicDxe.inf
 
   INF MdeModulePkg/Universal/DevicePathDxe/DevicePathDxe.inf
 
@@ -43,7 +43,7 @@
   INF FatPkg/EnhancedFatDxe/Fat.inf
   INF MdeModulePkg/Universal/Disk/UnicodeCollation/EnglishDxe/EnglishDxe.inf
 
-#  INF Binaries/m55xq/QcomPkg/Drivers/UFSDxe/UFSDxe.inf
+#   INF Binaries/m55xq/QcomPkg/Drivers/UFSDxe/UFSDxe.inf
   INF Binaries/m55xq/QcomPkg/Drivers/CmdDbDxe/CmdDbDxe.inf
   INF Binaries/m55xq/QcomPkg/Drivers/PwrUtilsDxe/PwrUtilsDxe.inf
   INF Binaries/m55xq/QcomPkg/Drivers/RpmhDxe/RpmhDxe.inf
@@ -76,27 +76,27 @@
   INF SiliciumPkg/Drivers/SimpleFbDxe/SimpleFbDxe.inf
 !endif
 
-#   INF Binaries/m55xq/QcomPkg/Drivers/ButtonsDxe/ButtonsDxe.inf
-#   INF Binaries/m55xq/QcomPkg/Drivers/UsbPwrCtrlDxe/UsbPwrCtrlDxe.inf
+  INF Binaries/m55xq/QcomPkg/Drivers/ButtonsDxe/ButtonsDxe.inf
+  INF Binaries/m55xq/QcomPkg/Drivers/UsbPwrCtrlDxe/UsbPwrCtrlDxe.inf
 #   INF Binaries/m55xq/QcomPkg/Drivers/TsensDxe/TsensDxe.inf
   INF Binaries/m55xq/QcomPkg/Drivers/DDRInfoDxe/DDRInfoDxe.inf
-#   INF Binaries/m55xq/QcomPkg/Drivers/UsbfnDwc3Dxe/UsbfnDwc3Dxe.inf
-#   INF Binaries/m55xq/QcomPkg/Drivers/XhciPciEmulation/XhciPciEmulation.inf
-#   INF Binaries/m55xq/QcomPkg/Drivers/XhciDxe/XhciDxe.inf
+  INF Binaries/m55xq/QcomPkg/Drivers/UsbfnDwc3Dxe/UsbfnDwc3Dxe.inf
+  INF Binaries/m55xq/QcomPkg/Drivers/XhciPciEmulation/XhciPciEmulation.inf
+  INF Binaries/m55xq/QcomPkg/Drivers/XhciDxe/XhciDxe.inf
 
   INF MdeModulePkg/Bus/Usb/UsbBusDxe/UsbBusDxe.inf
   INF MdeModulePkg/Bus/Usb/UsbKbDxe/UsbKbDxe.inf
   INF MdeModulePkg/Bus/Usb/UsbMassStorageDxe/UsbMassStorageDxe.inf
 
-#   INF Binaries/m55xq/QcomPkg/Drivers/UsbMsdDxe/UsbMsdDxe.inf
-#   INF Binaries/m55xq/QcomPkg/Drivers/UsbDeviceDxe/UsbDeviceDxe.inf
-#   INF Binaries/m55xq/QcomPkg/Drivers/UsbConfigDxe/UsbConfigDxe.inf
-#   INF Binaries/m55xq/QcomPkg/Drivers/UsbInitDxe/UsbInitDxe.inf
+  INF Binaries/m55xq/QcomPkg/Drivers/UsbMsdDxe/UsbMsdDxe.inf
+  INF Binaries/m55xq/QcomPkg/Drivers/UsbDeviceDxe/UsbDeviceDxe.inf
+  INF Binaries/m55xq/QcomPkg/Drivers/UsbConfigDxe/UsbConfigDxe.inf
+  INF Binaries/m55xq/QcomPkg/Drivers/UsbInitDxe/UsbInitDxe.inf
 #   INF Binaries/m55xq/QcomPkg/Drivers/UCDxe/UCDxe.inf
 #   INF Binaries/m55xq/QcomPkg/Drivers/RngDxe/RngDxe.inf
 #  INF Binaries/m55xq/QcomPkg/Drivers/PILDxe/PILDxe.inf
 #  INF Binaries/m55xq/QcomPkg/Drivers/PILProxyDxe/PILProxyDxe.inf
-#   INF Binaries/m55xq/QcomPkg/Drivers/PmicGlinkDxe/PmicGlinkDxe.inf
-#   INF Binaries/m55xq/QcomPkg/Drivers/QcomChargerDxeLA/QcomChargerDxeLA.inf
-#   INF Binaries/m55xq/QcomPkg/Drivers/ChargerExDxe/ChargerExDxe.inf
-#   INF Binaries/m55xq/QcomPkg/Drivers/LimitsDxe/LimitsDxe.inf
+  INF Binaries/m55xq/QcomPkg/Drivers/PmicGlinkDxe/PmicGlinkDxe.inf
+  INF Binaries/m55xq/QcomPkg/Drivers/QcomChargerDxeLA/QcomChargerDxeLA.inf
+  INF Binaries/m55xq/QcomPkg/Drivers/ChargerExDxe/ChargerExDxe.inf
+  INF Binaries/m55xq/QcomPkg/Drivers/LimitsDxe/LimitsDxe.inf
